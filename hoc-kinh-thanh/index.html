@@ -95,7 +95,6 @@ body.menu-open
 .langswitch a.on{background:#1d2522;color:#f4f1e9}
 @media(max-width:720px){.langswitch{font-size:10px}.langswitch a{padding:4px 8px}}
 </style>
-<link rel="stylesheet" href="/assets/angel-chat.css?v=4">
 </head>
 <body>
 <header class="topbar">
@@ -316,8 +315,6 @@ emenu.querySelectorAll('.emenu-link').forEach(function(a){a.addEventListener('cl
 addEventListener('keydown',function(e){if(!menuOpen())return;var links=Array.prototype.slice.call(emenu.querySelectorAll('.emenu-link'));var i=links.indexOf(document.activeElement);if(e.key==='Escape'){closeMenu();}else if(e.key==='ArrowDown'){e.preventDefault();links[(i+1+links.length)%links.length].focus();}else if(e.key==='ArrowUp'){e.preventDefault();links[(i-1+links.length)%links.length].focus();}else if(e.key==='Tab'){var fl=[menuTrigger].concat(links),fi=fl.indexOf(document.activeElement);if(e.shiftKey&&fi<=0){e.preventDefault();fl[fl.length-1].focus();}else if(!e.shiftKey&&fi===fl.length-1){e.preventDefault();fl[0].focus();}}});
 })();
 </script>
-
-<script src="/assets/angel-chat.js?v=3" defer></script>
 <!-- GATE:HOC-KINH-THANH -->
 <div id="hkt-gate" style="position:fixed;inset:0;z-index:99999;background:#17201d;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box">
   <div style="max-width:340px;width:100%;text-align:center;font-family:inherit">
