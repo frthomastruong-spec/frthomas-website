@@ -275,6 +275,12 @@
     font-family: var(--serif); font-weight: 700; font-size: .78rem; letter-spacing: .1em;
     color: #fffdf6; background: var(--navy); border-radius: 999px; padding: 5px 13px; text-transform: uppercase;
   }
+  .day-icon {
+    display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px;
+    color: var(--gold-deep, #9a7b2d); background: rgba(199,170,112,.16); border: 1px solid rgba(199,170,112,.45);
+    border-radius: 999px; flex: 0 0 auto;
+  }
+  .day-icon svg { width: 20px; height: 20px; }
   .dateline { font-size: .86rem; font-weight: 600; color: var(--muted); letter-spacing: .03em; }
   .today-pill {
     font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
@@ -516,6 +522,12 @@ body.menu-open
     <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.2 5.2l1.7 1.7M17.1 17.1l1.7 1.7M18.8 5.2l-1.7 1.7M6.9 17.1l-1.7 1.7"/></g></symbol>
     <symbol id="i-money" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="7" width="18" height="10.5" rx="2"/><circle cx="12" cy="12.3" r="2.6"/><path d="M6.2 10v.01M17.8 14.5v.01" stroke-linecap="round"/></g></symbol>
     <symbol id="i-wifi" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 10.5a10 10 0 0 1 14 0M8.4 13.8a5.6 5.6 0 0 1 7.2 0"/><circle cx="12" cy="17.4" r="1.4" fill="currentColor" stroke="none"/></g></symbol>
+<symbol id="i-boat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15.5h16l-2.2 4H6.2zM12 15.5V5M12 5l6 7H12M5 20.5c1.6 1 3.1 1 4.7 0s3.1-1 4.7 0 3.1 1 4.6 0"/></g></symbol>
+<symbol id="i-mountain" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19.5 9 7l3.2 5.2L14.5 8 21 19.5zM9 7l1.6 2.6L12.2 8"/></g></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 4l8 7.5M6.5 10v9h11v-9M10 19v-5h4v5"/></g></symbol>
+<symbol id="i-cable" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5 21 9M12 7.2v3M8.5 10.2h7l-1 7h-5zM10.2 13h3.6"/></g></symbol>
+<symbol id="i-city" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9h6v12M10 21V4h7v17M17 21v-8h3v8M7 12.5h.01M7 16h.01M13.5 8h.01M13.5 12h.01M13.5 16h.01"/></g></symbol>
+
     <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
     <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="6" width="16" height="14.5" rx="2"/><path d="M4 10.5h16M8.5 3.5V7M15.5 3.5V7"/><path d="M8 14.5h2.5M8 17.3h5" /></g></symbol>
     <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -680,7 +692,7 @@ body.menu-open
 
         <article class="reveal day" id="day-1" aria-label="Day 1: Nội Bài — Hạ Long">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 1</span><span class="dateline">Monday · January 3, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-plane"/></svg></span><span class="daynum">Day 1</span><span class="dateline">Monday · January 3, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Nội Bài — Hạ Long</h3>
             <ul class="bullets">
               <li>Meet at Nội Bài International Airport at 11:00 a.m.; lunch in Hanoi, then drive to Hạ Long.</li>
@@ -692,7 +704,7 @@ body.menu-open
 
         <article class="reveal day" id="day-2" aria-label="Day 2: Hạ Long Bay — Hanoi">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 2</span><span class="dateline">Tuesday · January 4, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-church"/></svg></span><span class="daynum">Day 2</span><span class="dateline">Tuesday · January 4, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Hạ Long Bay — Hanoi</h3>
             <ul class="bullets">
               <li>Cruise Hạ Long Bay: Sửng Sốt Cave, Thiên Cung Cave, Fighting Cock Islet and Incense Burner Islet; lunch on board.</li>
@@ -704,7 +716,7 @@ body.menu-open
 
         <article class="reveal day" id="day-3" aria-label="Day 3: Hanoi — Sở Kiện — Phát Diệm — Ninh Bình">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 3</span><span class="dateline">Wednesday · January 5, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-bell"/></svg></span><span class="daynum">Day 3</span><span class="dateline">Wednesday · January 5, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Hanoi — Sở Kiện — Phát Diệm — Ninh Bình</h3>
             <ul class="bullets">
               <li>Private Mass at Sở Kiện Basilica, which keeps relics of more than 90 Vietnamese martyrs.</li>
@@ -716,7 +728,7 @@ body.menu-open
 
         <article class="reveal day" id="day-4" aria-label="Day 4: Châu Sơn — Tràng An — Vinh">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 4</span><span class="dateline">Thursday · January 6, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-boat"/></svg></span><span class="daynum">Day 4</span><span class="dateline">Thursday · January 6, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Châu Sơn — Tràng An — Vinh</h3>
             <ul class="bullets">
               <li>Private Mass at Châu Sơn Monastery.</li>
@@ -728,7 +740,7 @@ body.menu-open
 
         <article class="reveal day" id="day-5" aria-label="Day 5: Vinh — Phong Nha — Quảng Trị">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 5</span><span class="dateline">Friday · January 7, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-mountain"/></svg></span><span class="daynum">Day 5</span><span class="dateline">Friday · January 7, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Vinh — Phong Nha — Quảng Trị</h3>
             <ul class="bullets">
               <li>Drive to Phong Nha; private Mass at Hội Nghĩa parish.</li>
@@ -740,7 +752,7 @@ body.menu-open
 
         <article class="reveal day day-hl" id="day-6" aria-label="Day 6: La Vang — Huế">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 6</span><span class="dateline">Saturday · January 8, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-cross"/></svg></span><span class="daynum">Day 6</span><span class="dateline">Saturday · January 8, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>La Vang — Huế</h3>
             <ul class="bullets">
               <li>Private Mass at the National Marian Centre of La Vang.</li>
@@ -752,7 +764,7 @@ body.menu-open
 
         <article class="reveal day" id="day-7" aria-label="Day 7: Huế — Bà Nà Hills — Da Nang">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 7</span><span class="dateline">Sunday · January 9, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-cable"/></svg></span><span class="daynum">Day 7</span><span class="dateline">Sunday · January 9, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Huế — Bà Nà Hills — Da Nang</h3>
             <ul class="bullets">
               <li>Bà Nà Hills: Golden Bridge, French Village, Le Jardin d’Amour and buffet lunch.</li>
@@ -764,7 +776,7 @@ body.menu-open
 
         <article class="reveal day" id="day-8" aria-label="Day 8: Da Nang — Trà Kiệu — Nha Trang">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 8</span><span class="dateline">Monday · January 10, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-sun"/></svg></span><span class="daynum">Day 8</span><span class="dateline">Monday · January 10, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Da Nang — Trà Kiệu — Nha Trang</h3>
             <ul class="bullets">
               <li>Private Mass at the Marian centre of Trà Kiệu.</li>
@@ -776,7 +788,7 @@ body.menu-open
 
         <article class="reveal day day-hl" id="day-9" aria-label="Day 9: Nha Trang — Buôn Ma Thuột: Ordination Anniversary">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 9</span><span class="dateline">Tuesday · January 11, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-candle"/></svg></span><span class="daynum">Day 9</span><span class="dateline">Tuesday · January 11, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Nha Trang — Buôn Ma Thuột: Ordination Anniversary</h3>
             <ul class="bullets">
               <li>Visit Nha Trang Cathedral (Stone Church), then drive to Buôn Ma Thuột.</li>
@@ -788,7 +800,7 @@ body.menu-open
 
         <article class="reveal day day-hl" id="day-10" aria-label="Day 10: Buôn Ma Thuột — Home Parish and Family">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 10</span><span class="dateline">Wednesday · January 12, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-home"/></svg></span><span class="daynum">Day 10</span><span class="dateline">Wednesday · January 12, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Buôn Ma Thuột — Home Parish and Family</h3>
             <ul class="bullets">
               <li>Private Mass at Fr. Thomas’s home parish.</li>
@@ -800,7 +812,7 @@ body.menu-open
 
         <article class="reveal day" id="day-11" aria-label="Day 11: Buôn Ma Thuột — Giang Sơn — Đà Lạt">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 11</span><span class="dateline">Thursday · January 13, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-mountain"/></svg></span><span class="daynum">Day 11</span><span class="dateline">Thursday · January 13, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Buôn Ma Thuột — Giang Sơn — Đà Lạt</h3>
             <ul class="bullets">
               <li>Visit Our Lady of Giang Sơn on the way to Đà Lạt.</li>
@@ -812,7 +824,7 @@ body.menu-open
 
         <article class="reveal day" id="day-12" aria-label="Day 12: Đà Lạt — Núi Cúi — Vũng Tàu">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 12</span><span class="dateline">Friday · January 14, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-cross"/></svg></span><span class="daynum">Day 12</span><span class="dateline">Friday · January 14, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Đà Lạt — Núi Cúi — Vũng Tàu</h3>
             <ul class="bullets">
               <li>Visit Đà Lạt Cathedral (Chicken Church); lunch at Gia Kiệm.</li>
@@ -824,7 +836,7 @@ body.menu-open
 
         <article class="reveal day" id="day-13" aria-label="Day 13: Vũng Tàu — Cần Thơ — Tắc Sậy — Bạc Liêu">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 13</span><span class="dateline">Saturday · January 15, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-church"/></svg></span><span class="daynum">Day 13</span><span class="dateline">Saturday · January 15, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Vũng Tàu — Cần Thơ — Tắc Sậy — Bạc Liêu</h3>
             <ul class="bullets">
               <li>Visit Song Vĩnh Church, then drive to Cần Thơ for lunch.</li>
@@ -836,7 +848,7 @@ body.menu-open
 
         <article class="reveal day" id="day-14" aria-label="Day 14: Bạc Liêu — Mỹ Tho — Ho Chi Minh City">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 14</span><span class="dateline">Sunday · January 16, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-boat"/></svg></span><span class="daynum">Day 14</span><span class="dateline">Sunday · January 16, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Bạc Liêu — Mỹ Tho — Ho Chi Minh City</h3>
             <ul class="bullets">
               <li>Mekong Delta by boat: Dragon, Unicorn, Turtle and Phoenix islets, with lunch on Thới Sơn.</li>
@@ -848,7 +860,7 @@ body.menu-open
 
         <article class="reveal day" id="day-15" aria-label="Day 15: Ho Chi Minh City">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 15</span><span class="dateline">Monday · January 17, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-city"/></svg></span><span class="daynum">Day 15</span><span class="dateline">Monday · January 17, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Ho Chi Minh City</h3>
             <ul class="bullets">
               <li>Private Mass at Huyện Sỹ Church; Notre-Dame Cathedral and Central Post Office.</li>
@@ -860,7 +872,7 @@ body.menu-open
 
         <article class="reveal day" id="day-16" aria-label="Day 16: Cha Tam — Farewell to Vietnam">
           <div class="day-body">
-            <p class="day-date"><span class="daynum">Day 16</span><span class="dateline">Tuesday · January 18, 2028</span><span class="today-pill" hidden>Today</span></p>
+            <p class="day-date"><span class="day-icon" aria-hidden="true"><svg><use href="#i-plane"/></svg></span><span class="daynum">Day 16</span><span class="dateline">Tuesday · January 18, 2028</span><span class="today-pill" hidden>Today</span></p>
             <h3>Cha Tam — Farewell to Vietnam</h3>
             <ul class="bullets">
               <li>Breakfast and shopping at Bến Thành Market.</li>
